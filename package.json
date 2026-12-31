@@ -24,7 +24,7 @@
     "directory": "dist/main"
   },
   "peerDependencies": {
-    "@commitlint/cli": "^20",
+    "@commitlint/cli": "^20 || ^21.0.0",
     "@commitlint/config-conventional": "^20",
     "@commitlint/prompt-cli": "^20",
     "@eslint/js": "^9",
